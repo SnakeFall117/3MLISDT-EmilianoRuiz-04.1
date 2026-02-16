@@ -1,0 +1,7 @@
+Nombre: Emiliano
+Apellidos: Ruiz Orantes
+Edad: 26
+Telefono: qweqwe
+Estatura: qweqwe
+Género: Masculino
+----------------------------------------
